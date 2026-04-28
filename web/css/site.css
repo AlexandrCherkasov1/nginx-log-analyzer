@@ -1,0 +1,121 @@
+main > .container {
+    padding: 28px 15px;
+}
+
+.not-set {
+    color: #c55;
+    font-style: italic;
+}
+
+/* add sorting icons to gridview sort links */
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+    background: transparent;
+}
+
+a.asc:after {
+    border-bottom: solid 7px #212529;
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px #212529;
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
+}
+
+.hint-block {
+    display: block;
+    margin-top: 5px;
+    color: #999;
+}
+
+.error-summary {
+    color: #a94442;
+    background: #fdf7f7;
+    border-left: 3px solid #eed3d7;
+    padding: 10px 20px;
+    margin: 0 0 15px 0;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.dashboard {
+    color: #172033;
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+    font-size: 32px;
+    margin: 0 0 6px;
+}
+
+.dashboard-header p {
+    color: #64748b;
+    margin: 0;
+}
+
+.filter-panel,
+.chart-panel,
+.table-panel {
+    border: 1px solid #d8dee8;
+    background: #fff;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.chart-panel h2,
+.table-panel h2 {
+    font-size: 18px;
+    margin: 0 0 14px;
+}
+
+.url-cell {
+    max-width: 520px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media (max-width: 991px) {
+    .dashboard-header,
+    .filter-actions {
+        display: block;
+    }
+
+    .filter-actions .btn + .btn {
+        margin-top: 8px;
+    }
+
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
